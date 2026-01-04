@@ -1,0 +1,7 @@
+{
+  "name": "CreatorDP Pro",
+  "description": "Transform your profile and cover photos into professional creator-style visuals using AI. Keep your identity while upgrading your brand.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
